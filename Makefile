@@ -6,6 +6,9 @@ install:
 start:
 	uv run keep-mcp
 
+start-sse:
+	uv run keep-mcp --sse
+
 test:
 	uv run pytest tests/test_keep_client.py tests/test_server.py -v
 

@@ -277,4 +277,9 @@ async def remove_label_from_note(note_id: str, label_id: str) -> str:
 
 
 def main():
-    mcp.run()
+    import sys
+
+    if "--sse" in sys.argv:
+        mcp.run(transport="sse")
+    else:
+        mcp.run()
